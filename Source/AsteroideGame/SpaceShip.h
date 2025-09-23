@@ -77,4 +77,8 @@ public:
 	UFUNCTION()
 	void AddScore(int a);
 	
+	UFUNCTION(BlueprintNativeEvent, BlueprintCallable)
+    void Explode();
+    void Explode_Implementation();
+	
 };

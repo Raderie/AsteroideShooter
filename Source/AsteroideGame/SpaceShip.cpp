@@ -109,6 +109,7 @@ void ASpaceShip::Shoot()
 	{
 		bShoot=true;
 		FVector SpawnLocation = FVector(GetActorLocation());//+(GetActorForwardVector()*FrontDist)
+		Explode();
 		ABullet* b = GetWorld()->SpawnActor<ABullet>(bullet, SpawnLocation, FRotator::ZeroRotator);
 		if (b!=nullptr)
 		{
@@ -118,5 +119,7 @@ void ASpaceShip::Shoot()
 		GetWorldTimerManager().SetTimer(MyTimerHandle, this, &ASpaceShip::ChangeShoot, 0.3, false);
 	}
 }
-
+void ASpaceShip::Explode_Implementation()
+{
+}
 
